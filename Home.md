@@ -1,5 +1,5 @@
 # EngineDataLogger
----
+
 This project is the result of necessity. It is built to be modular, gathering telemetry from available sources and sending useful output where desired.
 
 Please feel free to edit this wiki, add pages, etc to make the documentation more clear.
@@ -26,11 +26,12 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 	+ Eg. Connect Ignitech ignition with a [USB to serial converter](https://www.amazon.com/Serial-Usb-Adapter/s?k=Serial+To+Usb+Adapter)
 - <details>
   <summary>Install Raspberry Pi OS</summary>
-	1. [Download system image](https://www.raspberrypi.org/documentation/installation/installing-images/)
-	2. [Use NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md)
+
+	+ [Download system image](https://www.raspberrypi.org/documentation/installation/installing-images/) OR
+	+ [Use NOOBS](https://www.raspberrypi.org/documentation/installation/noobs.md)
 		
 </details>
--
+
 - Download EngineDataLogger
 
 		git clone https://github.com/techie66/EngineDataLogger.git
@@ -39,16 +40,17 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 - <details>
   <summary>Install Pre-requisites</summary>
 	There is a script in the main folder of the code that will run the commands to install the current version of each dependency that you may need.
-	1. You must have a C/C++ compiler installed, as well as basic development headers.
+
+	+ You must have a C/C++ compiler installed, as well as basic development headers.
 
 			./install-deps.sh build-essential
-	2. libIgnitech is needed to talk to a TCIP-4 from Ignitech. Skip this if you don't need it and pass `--without-ignitech` to configure.
+	+ libIgnitech is needed to talk to a TCIP-4 from Ignitech. Skip this if you don't need it and pass `--without-ignitech` to configure.
 
 			./install-deps.sh ignitech
-	3. bcm2835 and libISP are needed to talk to an Innovate Motorsports sensor controller. Skip this if you don't need it and pass `--without-isp2` and `--without-bcm2835` to configure.
+	+ bcm2835 and libISP are needed to talk to an Innovate Motorsports sensor controller. Skip this if you don't need it and pass `--without-isp2` and `--without-bcm2835` to configure.
 
 			./install-deps.sh isp
-	4. Bluetooth development headers and flatbuffers are necessary to communicate with the dashboard companion app. Skip this if you don't need it and pass `--without-flatbuffers` and `--without-bluetooth` to configure.
+	+ Bluetooth development headers and flatbuffers are necessary to communicate with the dashboard companion app. Skip this if you don't need it and pass `--without-flatbuffers` and `--without-bluetooth` to configure.
 
 			./install-deps.sh bluetooth
 			./install-deps.sh flatbuffers
@@ -58,9 +60,9 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 - Install this software
 
 	```
-./configure
-make
-sudo make install
+	./configure
+	make
+	sudo make install
 
 - Setup configuration
 
