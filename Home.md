@@ -46,7 +46,7 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 			./install-deps.sh build-essential
     + make sure, *autoreconf* and *cmake* command work. If not, install them
                    
-            sudo apt install dh-autoreconf cmake********
+            sudo apt install dh-autoreconf cmake
 	+ libIgnitech is needed to talk to a TCIP-4 from Ignitech. Skip this if you don't need it and pass `--without-ignitech` to configure.
 
 			./install-deps.sh ignitech
