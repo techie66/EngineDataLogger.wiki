@@ -6,6 +6,7 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 
 - Inputs
 	+ Innovate LC-2 oxygen sensor controller
+	+ Ignitech WB-2 oxygen sensor (CAN)
 	+ Ignitech TCIP-4 ignition module
 	+ Custom input via micro-controllers connected to USB or i2c. There are separate projects that cover these.
 		* [Front Controls](URL)
