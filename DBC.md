@@ -40,10 +40,14 @@ So to get a two-bit signal that is in bits 0,1
 * Big endian:    `1|2@0+`
 * Little endian: `0|2@1+`
 
-The ways some signals are packed into the frame is what really forces this decision. For example: 
+The ways some signals are packed into the frame is what really forces this decision. <BR>
+For example: <BR>
 To get an 8 bit signal that has its Most significant 4 bits in the bottom of byte1 and 4 least significant bits in the top of byte2
+
 * Big Endian:  `11|8@0+` (ie. 11,10,9,8,23,22,21,20)
+
 To get an 8 bit signal that has its least significant 4 bits in the top of byte1 and 4 most significant bits in the bottom of byte2
+
 * Little Endian:  `12|8@1+` (ie. 12,13,14,15,16,17,18,19)
 
 Bit indices
@@ -78,7 +82,6 @@ BO_ 500 IO_DEBUG: 4 IO
  SG_ IO_DEBUG_test_signed : 8|8@1- (1,-128) [0|0] "" DBG
 ```
 
-<BR/>
 
 ### Fractional Signals (float) ###
 A floating point variable can be sent by deciding the range, and the precision that you require.  For example, if we choose 8-bits, with `0.1` as a fraction, we can send the data range of `0.0 -> 25.5`.  On the other hand, if we want more precision and negative representation, we could use 12-bits with `0.01` as a fraction, and an offset.  The second fractional signal also contains an explicit minimum and maximum, which is limited by 12-bit that can represent 4096 different numbers, and by factoring in the offset, and using half of the range for negative representation, it ends up with the limited range of `-20.48 -> 20.47`
@@ -91,7 +94,6 @@ BO_ 500 IO_DEBUG: 4 IO
  SG_ IO_DEBUG_test_float2 : 24|12@1+ (0.01,-20.48) [-20.48|20.47] "" DBG
 ```
 
-<BR/>
 ### Enumeration Types ###
 An enumeration type is used where the user wishes to use or see names, instead of numbers.  For example, instead of a state machine showing up as "0, 1, 2", we could see it as "stopped, running, paused".  It is accomplished by adding two new lines in the DBC file.
 
@@ -106,7 +108,7 @@ BA_ "FieldType" SG_ 500 IO_DEBUG_test_enum "IO_DEBUG_test_enum";
 VAL_ 500 IO_DEBUG_test_enum 2 "IO_DEBUG_test2_enum_two" 1 "IO_DEBUG_test2_enum_one" ;
 ```
 
-<BR/>
+
 ### Multiplexed Message ###
 A multiplexed message can be used (indirectly) to send more than 8 bytes using a single message ID.  For example, if we use a 2-bit MUX, we can send 62-bits of data with four multiplexers (M0, M1, M2, M3).  In other words, your message could state that:
 *  If first 2-bits are 0 (M0), then 62-bits of data is for the car's front sensors
