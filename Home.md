@@ -9,8 +9,9 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 	+ Ignitech WB-2 oxygen sensor (CAN)
 	+ Ignitech TCIP-4 ignition module
 	+ Custom input via micro-controllers connected to USB or i2c. There are separate projects that cover these.
-		* [Front Controls](URL)
-		* [Engine Data](URL)
+		* [Front Controls](https://github.com/techie66/EngineDataLogger-FrontControls)
+		* [Engine Data](https://github.com/techie66/EngineDataLogger-EngineData)
+	+ Any CAN device via [DBC Files](URL)
 - Outputs
 	+ Log files (the original purpose)
 	+ [Dashboard](https://github.com/techie66/EngineDataLogger---Dashboard) App on a mobile device (Android Only) 
@@ -41,7 +42,7 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 		
 - <details>
   <summary>Install Pre-requisites</summary>
-	There is a script in the main folder of the code that will run the commands to install the current version of each dependency that you may need.
+	There is a script in the main folder of the code that will run the commands to install the current version of each dependency that you may need. The script is simple and assumes Raspberry Pi OS.
 
 	+ You must have a C/C++ compiler installed, as well as basic development headers.
 
