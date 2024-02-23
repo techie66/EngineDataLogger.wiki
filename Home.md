@@ -11,7 +11,7 @@ Please feel free to edit this wiki, add pages, etc to make the documentation mor
 	+ Custom input via micro-controllers connected to USB or i2c. There are separate projects that cover these.
 		* [Front Controls](https://github.com/techie66/EngineDataLogger-FrontControls)
 		* [Engine Data](https://github.com/techie66/EngineDataLogger-EngineData)
-	+ Any CAN device via [DBC Files](URL)
+	+ Any CAN device via [DBC Files](DBC)
 - Outputs
 	+ Log files (the original purpose)
 	+ [Dashboard](https://github.com/techie66/EngineDataLogger---Dashboard) App on a mobile device (Android Only) 
