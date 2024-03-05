@@ -21,7 +21,7 @@ BO_ 500 IO_DEBUG: 4 IO
 ```
 
 Observations:
-*  The message name is `IO_DEBUG` and MID is `500` (decimal), and the length is `4'` bytes (though we only need 1 for 8-bit signal)
+*  The message name is `IO_DEBUG` and MID is `500` (decimal), and the length is `4` bytes (though we only need 1 for 8-bit signal)
    * IF the MIDs are standard (11bit) it is just the decimal value instead of the HEX as it is normally written. For extended, a 32 bit number is used and the highest bit is set to 1, so basically just add 2147483648 to the decimal value of the MID to make it extended.
 *  The sender is `IO`
 
