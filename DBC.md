@@ -75,14 +75,14 @@ CM_ BO_ 500 IO_DEBUG_test_unsigned "Comment about the IO_DEBUG_test_unsigned sig
 ```
 
 ### Signed Signal ###
-A signed signal can be sent by simply applying a negative offset to a signal.  Let's add a signed signal to the previous message.
+A signed signal can be sent by simply applying a negative offset to an unsigned signal. The raw bits can also be interpreted as a twos-complement signed integer by specifying (-) after the endianess. Let's add two signed signals to the previous message to see the difference.
 
 ```
 BO_ 500 IO_DEBUG: 4 IO
- SG_ IO_DEBUG_test_unsigned : 0|8@1+ (1,0) [0|0] "" DBG
- SG_ IO_DEBUG_test_signed : 8|8@1- (1,-128) [0|0] "" DBG
+ SG_ IO_DEBUG_test_unsigned : 0|8@1+ (1,0) [0|255] "" DBG
+ SG_ IO_DEBUG_test_signed : 8|8@1+ (1,-128) [-128|127] "" DBG
+ SG_ IO_DEBUG_test_signed2 : 8|8@1- (1,0) [-128|127] "" DBG
 ```
-
 
 ### Fractional Signals (float) ###
 A floating point variable can be sent by deciding the range, and the precision that you require.  For example, if we choose 8-bits, with `0.1` as a fraction, we can send the data range of `0.0 -> 25.5`.  On the other hand, if we want more precision and negative representation, we could use 12-bits with `0.01` as a fraction, and an offset.  The second fractional signal also contains an explicit minimum and maximum, which is limited by 12-bit that can represent 4096 different numbers, and by factoring in the offset, and using half of the range for negative representation, it ends up with the limited range of `-20.48 -> 20.47`
