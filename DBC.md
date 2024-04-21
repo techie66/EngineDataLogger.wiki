@@ -1,7 +1,9 @@
-# This document is based off (http://socialledge.com/sjsu/index.php/DBC_Format)
+# CAN Bus DBC description file Format
+### This document is based off (http://socialledge.com/sjsu/index.php/DBC_Format)
 ## I am adding info as I figure it out, because the internet has bad documentation on this and most of it is basically just this wiki page anyways.
 ### Further Reading
 I am just starting this and working from an existing document. More information is available. 
+* [CANBus.app](https://canbus.app/) One of the best and most complete overall sources of CAN information. I found it after I started this wiki, and I may eventually just link to it.
 * [Cantools](https://github.com/cantools/cantools/blob/master/src/cantools/database/can/formats/dbc.py) source file gives good insight into lesser used syntax.
 * [CSS Electronics](https://www.csselectronics.com/pages/can-dbc-file-database-intro)
 DBC file is a proprietary format that describes the data over a CAN bus.
